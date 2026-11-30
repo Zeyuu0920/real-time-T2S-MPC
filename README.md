@@ -22,7 +22,7 @@ PyTorch and acados implementation of **T2S-MPC** for online adaptation to time-v
 
 ## Method
 
-**T2S-MPC** learns a time-conditioned neural residual model to compensate for changing dynamics. Fast updates adapt the output layer using recent observations; slow updates refine the hidden representation using recent and historical data. The residual is linearized along the predicted trajectory and incorporated into MPC, while model learning runs asynchronously with control.
+**T2S-MPC** learns a time-embedded neural residual model on two timescales to compensate for changing dynamics. Fast output-layer updates reweight the basis functions represented by the hidden layers to fit the observed residual dynamics, while slow hidden-layer updates revise the basis itself on a prescribed timescale. At each prediction stage, MPC approximates the learned residual compensation by linearizing the residual model around the predicted state and control input.
 
 <p align="center">
   <img src="media/method.png" width="900" alt="T2S-MPC overview: two-timescale online learning, residual dynamics, MPC, and robot feedback">
