@@ -2,6 +2,8 @@
 
 PyTorch and acados implementation of **T2S-MPC** for online adaptation to time-varying robot dynamics, with quadrotor and Unitree Go2 simulation experiments.
 
+**[Read the paper (PDF)](docs/T2S-MPC.pdf)**
+
 ## Table of Contents
 
 - [Demonstration Video](#demonstration-video)
